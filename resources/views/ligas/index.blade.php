@@ -1,5 +1,12 @@
-@extends('layouts.app')
-@section('content')
+
+<x-app-layout>
+  <!-- HERO -->
+  <section class="hero">
+    <h1 class="hero-title">
+      Ligas
+    </h1>
+  </section>
+
 @if (session('success'))
     <div class="alert alert-success alert-dismissible fade show" role="alert">
         {{ session('success') }}
@@ -50,5 +57,4 @@
             </tbody>
         </table>
     </div>
-
-@endsection
+</x-app-layout>

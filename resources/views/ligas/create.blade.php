@@ -1,5 +1,11 @@
-@extends('layouts.app')
-@section('content')
+<x-app-layout>
+  <!-- HERO -->
+  <section class="hero">
+    <h1 class="hero-title">
+      Crear Nueva Liga
+    </h1>
+  </section>
+
 
 
 <!-- formulario para agregar nueva liga -->
@@ -39,4 +45,4 @@
             <button type="submit" class="btn btn-primary">Nueva liga</button>
         </form>
     </div>
-@endsection
+</x-app-layout>
